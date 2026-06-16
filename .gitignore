@@ -1,0 +1,38 @@
+# 模型检查点
+checkpoints/
+
+# 数据集和预训练模型
+data/
+
+# 日志
+logs/
+
+# 训练profile
+profile/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
